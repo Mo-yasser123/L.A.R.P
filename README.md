@@ -6,6 +6,8 @@ Welcome to my foundational software engineering repository!
 
 As a first-year computer science student, I realized that mastering syntax is not enough. The true core of software engineering lies in structured problem-solving. This repository bridges the gap between human logic and machine execution using **LARP**.
 
+**(Note: I am fully aware that LARP is not the most modern or advanced tool, but it is the specific software mandated by my university professor to learn these foundational concepts.)**
+
 ## 🎯 Purpose
 This workspace is dedicated entirely to low-level logic design. Every project here is solved using:
 1. **Structured Pseudocode:** Language-agnostic, step-by-step logical instructions.
